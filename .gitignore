@@ -1,0 +1,16 @@
+build/
+build-tests/
+build-nodiag/
+*.uf2
+*.elf
+*.bin
+# ...but the FPGA bitstream is a checked-in source artifact, not a build
+# output -- bsp/CMakeLists.txt hard-requires it (file(SIZE) check) and the
+# build cannot configure without it.
+!bsp/main_cpu/fpga/fpga_default_v5.bin
+*.hex
+*.map
+__pycache__/
+.venv/
+.idea/
+.vs/
